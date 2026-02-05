@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Ceyo Enterprise Theme - Off-White + Dark Text */
+    --background: 40 20% 96%;
+    --foreground: 222 47% 11%;
+
+    --card: 40 15% 98%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 40 20% 99%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 199 89% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 10% 92%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 40 10% 90%;
+    --muted-foreground: 222 20% 40%;
+
+    --accent: 199 89% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 10% 85%;
+    --input: 40 10% 85%;
+    --ring: 199 89% 40%;
+
+    --radius: 0.75rem;
+
+    /* Ceyo Custom Colors */
+    --ceyo-navy: 222 47% 15%;
+    --ceyo-navy-light: 222 20% 25%;
+    --ceyo-electric: 199 89% 40%;
+    --ceyo-electric-glow: 199 100% 50%;
+    --ceyo-success: 158 64% 42%;
+    --ceyo-gold: 45 93% 48%;
+    --ceyo-text-dim: 222 15% 50%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(199 89% 40% / 0.08) 0%, hsl(40 20% 96%) 50%);
+    --gradient-card: linear-gradient(180deg, hsl(40 15% 98%) 0%, hsl(40 10% 95%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(199 89% 40%) 0%, hsl(199 100% 50%) 100%);
+    --gradient-glow: radial-gradient(ellipse at center, hsl(199 89% 40% / 0.1) 0%, transparent 70%);
+
+    /* Shadows */
+    --shadow-card: 0 4px 24px -4px hsl(222 47% 11% / 0.1);
+    --shadow-glow: 0 0 40px -10px hsl(199 89% 40% / 0.2);
+    --shadow-button: 0 4px 14px -4px hsl(199 89% 40% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
