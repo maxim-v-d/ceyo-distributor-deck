@@ -5,10 +5,8 @@ import TitleSlide from "./slides/TitleSlide";
 import GeoIntroSlide from "./slides/GeoIntroSlide";
 import ActionPlanSlide from "./slides/ActionPlanSlide";
 import SolutionSlide from "./slides/SolutionSlide";
-import PlatformIntegrationSlide from "./slides/PlatformIntegrationSlide";
 import RevenueSlide from "./slides/RevenueSlide";
 import PartnersSlide from "./slides/PartnersSlide";
-import PricingSlide from "./slides/PricingSlide";
 import CTASlide from "./slides/CTASlide";
 
 const slides = [
@@ -17,7 +15,6 @@ const slides = [
   GeoIntroSlide,
   ActionPlanSlide,
   RevenueSlide,
-  PlatformIntegrationSlide,
   PartnersSlide,
   CTASlide,
 ];

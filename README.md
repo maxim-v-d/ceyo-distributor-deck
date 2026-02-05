@@ -12,10 +12,10 @@
 
 ```sh
 # Clone the repository
-git clone <YOUR_GIT_URL>
+git clone https://github.com/maxim-v-d/ceyo-distributor-deck.git
 
 # Navigate to the project directory
-cd ceyo-ai-distributor-deck
+cd ceyo-distributor-deck
 
 # Install dependencies
 npm i
